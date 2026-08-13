@@ -47,10 +47,20 @@ latest daily Ist-Daten feed, with useful service and delay attributes.
 Prepares station-to-station train sections with first- and second-class
 occupancy forecasts for a selected seven-day window.
 
+### [`zugzahlen`](zugzahlen/README.md)
+
+Prepares annual passenger- and freight-train traffic in both directions on
+railway infrastructure sections from 2021 through 2025.
+
+### [`einundaus`](einundaus/README.md)
+
+Prepares annual station activity as self-flows using average daily, weekday and
+non-weekday boarding and alighting figures.
+
 ### [`service-points-v2`](service-points-v2/README.md)
 
 Prepares the shared geocoded Swiss public-transport location reference used by
-the Ist-Daten and occupancy pipelines.
+the other pipelines.
 
 The linked dataset READMEs contain the Flowmap City project title and
 description, source links, column mapping and full preparation decisions.
