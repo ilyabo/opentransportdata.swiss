@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SOAP-ENV:Envelope
+  xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://datex2.eu/schema/2/2_0">
+  <SOAP-ENV:Body>
+    <d2LogicalModel modelBaseVersion="2">
+      <exchange>
+        <supplierIdentification>
+          <country>ch</country>
+          <nationalIdentifier>FlowmapCity</nationalIdentifier>
+        </supplierIdentification>
+      </exchange>
+      <payloadPublication xsi:type="GenericPublication" lang="en">
+        <publicationTime>__PUBLICATION_TIME__</publicationTime>
+        <publicationCreator>
+          <country>ch</country>
+          <nationalIdentifier>FlowmapCity</nationalIdentifier>
+        </publicationCreator>
+        <genericPublicationName>MeasuredDataFilter</genericPublicationName>
+        <genericPublicationExtension>
+          <measuredDataFilter>
+            <measurementSiteTableReference
+              targetClass="MeasurementSiteTable"
+              id="OTD:TrafficData"
+              version="0"/>
+          </measuredDataFilter>
+        </genericPublicationExtension>
+      </payloadPublication>
+    </d2LogicalModel>
+  </SOAP-ENV:Body>
+</SOAP-ENV:Envelope>

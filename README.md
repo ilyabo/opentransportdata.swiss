@@ -57,6 +57,12 @@ railway infrastructure sections from 2021 through 2025.
 Prepares annual station activity as self-flows using average daily, weekday and
 non-weekday boarding and alighting figures.
 
+### [`road-traffic-counters`](road-traffic-counters/README.md)
+
+Collects live directional road-counter snapshots and prepares vehicle volumes
+and speeds in coverage-aware time buckets. This optional pipeline requires an
+opentransportdata.swiss API key and is not included in `run-all.sh`.
+
 ### [`service-points-v2`](service-points-v2/README.md)
 
 Prepares the shared geocoded Swiss public-transport location reference used by
