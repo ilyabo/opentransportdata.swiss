@@ -1,0 +1,9 @@
+**/data/input/*
+**/data/output/*
+!**/data/input/.gitkeep
+!**/data/output/.gitkeep
+*.part
+*.duckdb
+*.duckdb.wal
+
+.DS_Store
